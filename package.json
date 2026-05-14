@@ -1,0 +1,12 @@
+{
+  "name": "awesome-vector-database",
+  "version": "1.0.0",
+  "description": "A curated list of awesome vector databases",
+  "scripts": {
+    "lint": "awesome-lint",
+    "test": "awesome-lint"
+  },
+  "devDependencies": {
+    "awesome-lint": "^2.3.0"
+  }
+}
